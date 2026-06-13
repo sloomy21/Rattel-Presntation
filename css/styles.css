@@ -712,6 +712,113 @@ ul {
   font-size: 0.9rem;
 }
 
+.dev-link {
+  color: var(--primary);
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.dev-link:hover {
+  color: var(--secondary);
+  text-decoration: underline;
+}
+
+/* Light Theme Overrides */
+:root.light-theme {
+  --bg-dark: #f8fafc;
+  --bg-card: rgba(255, 255, 255, 0.8);
+  --bg-card-hover: rgba(255, 255, 255, 1);
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --border-light: rgba(0, 0, 0, 0.1);
+  --glass-border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+:root.light-theme .navbar.scrolled {
+  background: rgba(248, 250, 252, 0.8);
+}
+
+:root.light-theme .logo {
+  color: var(--text-main);
+}
+
+:root.light-theme .btn-secondary {
+  background: rgba(0, 0, 0, 0.05);
+  color: var(--text-main);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+:root.light-theme .btn-secondary:hover {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+:root.light-theme .mockup-sidebar,
+:root.light-theme .mockup-stat,
+:root.light-theme .mockup-list div,
+:root.light-theme .stats-section,
+:root.light-theme .feature-icon-wrapper,
+:root.light-theme .leader-item {
+  background: rgba(0, 0, 0, 0.03);
+}
+
+:root.light-theme .leader-item:hover {
+  background: rgba(0, 0, 0, 0.06);
+}
+
+:root.light-theme .leader-board {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+:root.light-theme .footer {
+  background: #f1f5f9;
+}
+
+:root.light-theme .footer-bottom {
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+:root.light-theme .huge-icon {
+  color: var(--text-main);
+  opacity: 0.2;
+}
+
+/* Theme Toggle Button Styles */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.theme-toggle-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-main);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle-btn:hover {
+  background: rgba(128, 128, 128, 0.1);
+}
+
+.icon-moon {
+  display: none;
+}
+
+:root.light-theme .icon-sun {
+  display: none;
+}
+
+:root.light-theme .icon-moon {
+  display: block;
+}
+
 /* Animations (Intersection Observer) */
 .fade-in-up {
   opacity: 0;
